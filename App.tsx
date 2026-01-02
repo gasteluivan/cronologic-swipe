@@ -72,7 +72,7 @@ const App: React.FC = () => {
           </h1>
         </div>
         <div className="text-sm text-slate-400 hidden sm:block">
-          AI Powered Studio
+          GNI
         </div>
       </header>
 

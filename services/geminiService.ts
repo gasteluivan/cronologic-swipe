@@ -72,7 +72,7 @@ export const generateTransformedImage = async (base64Image: string, theme: Theme
       structurePrompt = `The image contains ${analysis.count} people (${genders}). Create exactly ${analysis.count} characters. Ensure the bodies and clothing match these genders (${genders}) respectively.`;
     }
 
-    const fullPrompt = `${theme.prompt} ${structurePrompt} Ensure the output is 8K resolution, super realistic, with well-defined skin textures and facial features. Integrate the faces from the source image seamlessly. High fidelity.`;
+    const fullPrompt = `${theme.prompt} ${structurePrompt} IMPORTANT: Generate a wide-angle full-body shot. Every person must be visible from the top of their head to the soles of their feet. Do not crop the legs or feet. Ensure the output is 8K resolution, super realistic, with well-defined skin textures and facial features. Integrate the faces from the source image seamlessly. High fidelity.`;
 
     // 3. Call the API
     const response = await ai.models.generateContent({
