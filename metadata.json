@@ -1,0 +1,7 @@
+{
+  "name": "ChronoLens AI Studio",
+  "description": "Transform your group photos into hyper-realistic scenarios using Gemini Nano.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
